@@ -1,0 +1,73 @@
+# Compiled source #
+###################
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+*.so.*
+*.a
+*.lib
+*.out
+*.obj
+*.elf
+*.pyc
+
+# Precompiled Headers #
+#######################
+*.gch
+*.pch
+
+# Compiled Dynamic libraries #
+##############################
+*.dylib
+*.dll
+*.def
+
+# Static Libraries #
+####################
+*.lai
+*.la
+*.lo
+
+# Executables #
+###############
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Debug files #
+###############
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Build directories #
+#####################
+/build/
+/bin/
+/lib/
+/dist/
+/out/
+
+# IDEs and editors #
+####################
+.vscode/
+.idea/
+*.swp
+*.swo
+*.user
+*.workspace
+*.project
+
+# OS files #
+############
+.DS_Store
+Thumbs.db
+
+# Logs #
+########
+*.log
